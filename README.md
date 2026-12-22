@@ -14,19 +14,28 @@ At Bosch Corporate Research, I work on software architecture, AI in production a
 
 ## Independent research
 
-### [Witness Census](https://github.com/Ox24/witness-census) &nbsp; · &nbsp; 2026
+### [QUAIL](https://github.com/Ox24/quail-lean) &nbsp; · &nbsp; 2026
 
-**[Sharp Word Lengths on Cycles and Tournaments with Certified Solution Counts for Agent Swarms](https://ox24.github.io/witness-census/)** · Preprint · [Read PDF](https://ox24.github.io/witness-census/paper.pdf)
+<a href="https://ox24.github.io/quail/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ox24/quail-lean/v1.2.0/brand/banner-dark.svg">
+    <img src="https://raw.githubusercontent.com/Ox24/quail-lean/v1.2.0/brand/banner.svg" width="100%" alt="QUAIL — Quantifying Unique Answers in Lean">
+  </picture>
+</a>
 
-Put one token at each corner of a pentagon. A move sends every token at one corner one or two steps clockwise. Can you reach the target `[4, 1, 1, 4, 4]` in five moves? [Try it in the browser](https://ox24.github.io/witness-census/explorer.html#routes). Six moves are necessary, and Lean checks that exactly **23** shortest solutions exist.
+**If three agents each find five solutions, how many different answers do we have?** QUAIL is my open-source framework for comparing agent proposals and verifying solution counts in Lean 4. In a [17-site experiment](https://ox24.github.io/quail/explorer.html?length=60&a=2&q=3#profiles), the 15 submissions produced **11 distinct maps**. Grouping the maps by the fixed-point counts of all their positive powers gave **9 of the 15 possible profiles**. QUAIL constructed the six missing profiles and [Lean checked the full list](https://github.com/Ox24/quail-lean/blob/v1.2.0/data/stress.lean).
 
-[<img src="https://raw.githubusercontent.com/Ox24/witness-census/v1.1.0/paper/figures/tournament.png" alt="One six-move route on five sites. Of the 300 targets with two destinations, 50 require six moves." width="800">](https://ox24.github.io/witness-census/explorer.html#routes)
+[Try the five-site puzzle](https://ox24.github.io/quail/explorer.html?target=41144&source=worker#routes) · [Change a cycle map](https://ox24.github.io/quail/explorer.html#maps) · [Give QUAIL a Lean goal](https://github.com/Ox24/quail-lean/blob/v1.2.0/research/GOALS.md) · [Download the CLI](https://github.com/Ox24/quail-lean/releases/download/v1.2.0/quail.pyz)
 
-For every odd $n\ge 5$, consider all strongly connected tournaments on $n$ sites. Which one minimizes the worst-case number of moves for targets with two destinations? The circulant tournament attains the minimum of **$n+1$**. This proves the rank-two case of [Conjecture 4.2 of Cameron and coauthors](https://link.springer.com/article/10.1007/s10801-016-0703-9#Sec4) in that range. The proof reduces the exceptional cases to three small routing problems. Three agents supplied valid endings. An independent search found another set. [Lean checks both](https://github.com/Ox24/witness-census/blob/v1.1.0/lean/Census/RankTwo.lean).
+**[Sharp Word Lengths on Cycles and Tournaments with Certified Solution Counts for Agent Swarms](https://ox24.github.io/quail/)** · Preprint · [Read PDF](https://ox24.github.io/quail/paper.pdf)
 
-On directed cycles the paper answers [Wójcik’s questions P2, P4 and P5](https://link.springer.com/article/10.1007/s00233-024-10482-2). You can [change a target map](https://ox24.github.io/witness-census/explorer.html#maps) or [replay the 17-site trial](https://ox24.github.io/witness-census/explorer.html#profiles) to see why fifteen valid submissions covered only nine of the fifteen possible fixed-point profiles.
+Place tokens 0 to 4 on the matching corners of a pentagon. A move sends all tokens at one corner one or two steps clockwise. Getting tokens 0, 3 and 4 to corner 4 and the other two to corner 1 takes six moves. [Lean verifies that exactly 23 shortest sequences work](https://github.com/Ox24/quail-lean/blob/v1.2.0/data/goals/Shortest.lean).
 
-[Download the CLI](https://github.com/Ox24/witness-census/releases/download/v1.1.0/witness-census.pyz) · [Give it a Lean goal](https://github.com/Ox24/witness-census/blob/v1.1.0/research/GOALS.md) · [Reproduce the results](https://github.com/Ox24/witness-census/blob/v1.1.0/research/REPRODUCE.md) · [Release 1.1.0](https://github.com/Ox24/witness-census/releases/tag/v1.1.0)
+The paper proves the **rank-two case** of [Cameron and coauthors’ Conjecture 4.2](https://link.springer.com/article/10.1007/s10801-016-0703-9#Sec4) for every odd $n\ge 5$. Among strongly connected tournaments on $n$ sites, the circulant tournament minimizes the worst-case number of moves for targets with two destinations. The minimum is **$n+1$**. The proof reduces the exceptional cases to three finite routing problems. Three agents supplied valid endings, and an independent search found another set. [Lean checks both proofs](https://github.com/Ox24/quail-lean/blob/v1.2.0/lean/Census/RankTwo.lean).
+
+For directed cycles, the paper answers [Wójcik’s questions P2, P4 and P5](https://link.springer.com/article/10.1007/s00233-024-10482-2).
+
+[Check the theorems in Lean](https://github.com/Ox24/quail-lean/blob/v1.2.0/examples/VerifyQuail.lean) · [Reproduce the experiments](https://github.com/Ox24/quail-lean/blob/v1.2.0/research/REPRODUCE.md) · [Release 1.2.0](https://github.com/Ox24/quail-lean/releases/tag/v1.2.0)
 
 ### [Quantifier-Scoped Neural Agents for P versus NP](https://github.com/Ox24/quantifier-scoped-agents) &nbsp; · &nbsp; 2026
 
