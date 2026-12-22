@@ -25,7 +25,7 @@ At Bosch Corporate Research, I work on software architecture, AI in production a
 
 **Yesterday “temperature” meant the bearing. Why did the same request read the room today?** EGRET is my agent harness for coding and data analysis. It checks which readings fit a question, asks when several match and records what ran. The same workspace works in a terminal, a local browser or your own application.
 
-[Try 300 readings](https://ox24.github.io/egret/explorer.html#catalog) · [Check an update order](https://ox24.github.io/egret/explorer.html#release) · [Download the starter kit](https://ox24.github.io/egret/egret-0.3.0.zip) · [Connect tools](https://ox24.github.io/egret/contracts.html) · [Embed the agent](https://ox24.github.io/egret/interfaces.html)
+[Try 300 readings](https://ox24.github.io/egret/explorer.html#catalog) · [Check an update order](https://ox24.github.io/egret/explorer.html#release) · [Download EGRET with the launcher](https://ox24.github.io/egret/egret-launcher-0.3.0.zip) · [Connect tools](https://ox24.github.io/egret/contracts.html) · [Embed the agent](https://ox24.github.io/egret/interfaces.html)
 
 **[The Tool That Was Right Yesterday](https://ox24.github.io/egret/#results)** · Preprint · [Read PDF](https://ox24.github.io/egret/egret.pdf)
 
