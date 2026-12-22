@@ -23,13 +23,13 @@ At Bosch Corporate Research, I work on software architecture, AI in production a
   </picture>
 </a>
 
-**Which tools finish the job?** Give an agent 100 tools and ask what happened to a machine in the last seven days. Finding the analyzer is only part of the job. Which database table, dates and stop records should it use? In the walkthrough, five calls answer the question. A live comparison and a chart take three more.
+**Which tool should an agent call next?** A catalog may have hundreds of functions and room to describe only a few. The highest-ranked call can still use the wrong record or leave too few calls to finish. I built EGRET to check which sequences still fit and where each argument comes from.
 
-I built EGRET so you can see why the agent chose each call. It checks where each argument came from, validates the replies and can switch to another approved source. Run it in a terminal, a local browser or your own application. The same harness supports coding tasks, Codex through ChatGPT sign-in and OpenRouter.
+In six runs across 100- and 300-tool catalogs, Freehand and EGRET both returned the requested report and chart every time. Five Freehand runs and all six EGRET runs also recorded every required step. EGRET had extra field mappings. In a follow-up with shared mappings and a known site, every run passed and Freehand needed fewer replies by batching calls.
 
-[Walk through eight calls](https://ox24.github.io/egret/explorer.html) · [Download the launcher](https://ox24.github.io/egret/egret-launcher-0.4.0.zip) · [Connect your tools](https://ox24.github.io/egret/tasks.html) · [Integrate EGRET](https://ox24.github.io/egret/interfaces.html)
+[Compare the decisions](https://ox24.github.io/egret/explorer.html) · [See the architecture](https://ox24.github.io/egret/#architecture) · [Download the launcher](https://ox24.github.io/egret/egret-launcher-0.5.0.zip) · [Connect your tools](https://ox24.github.io/egret/tasks.html) · [Integrate EGRET](https://ox24.github.io/egret/interfaces.html)
 
-**[Which Tools Finish the Job?](https://ox24.github.io/egret/#results)** · Executing Multi-Step Requests Across Large Agent Tool Catalogs · [Paper](https://ox24.github.io/egret/egret.pdf) · [Evidence and offline checks](https://ox24.github.io/egret/egret-evidence-0.4.0.zip)
+**[Beyond the Shortlist](https://ox24.github.io/egret/#results)** · Choosing Tool Calls When the Catalog Does Not Fit · [Paper](https://ox24.github.io/egret/egret.pdf) · [Evidence and offline checks](https://ox24.github.io/egret/egret-evidence-0.5.0.zip)
 
 ### [QUAIL](https://github.com/Ox24/quail-lean) &nbsp; · &nbsp; 2026
 
