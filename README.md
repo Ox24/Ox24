@@ -16,7 +16,7 @@ At Bosch Corporate Research, I work on software architecture, AI in production a
 
 ### [Witness Census](https://github.com/Ox24/witness-census) &nbsp; · &nbsp; 2026
 
-**[Certified Solution Counts for Agent Swarms and Sharp Word Lengths on a Directed Cycle](https://github.com/Ox24/witness-census/blob/v1.0.0/paper/main.pdf)** · Preprint
+**[Certified Solution Counts for Agent Swarms and Sharp Word Lengths on a Directed Cycle](https://ox24.github.io/witness-census/)** · Preprint · [Read PDF](https://ox24.github.io/witness-census/paper.pdf)
 
 If three agents submit fifteen valid answers, how many different solutions have they found? In a 17-state experiment, fifteen words on a directed cycle produced eleven maps and just nine distinct sequences of fixed-point counts. A counting theorem shows that exactly fifteen sequences are possible. The framework constructed the six missing examples, and Lean verified that the catalogue was complete.
 
@@ -24,7 +24,7 @@ If three agents submit fifteen valid answers, how many different solutions have 
 
 The paper gives the exact minimum word length for each attainable profile and answers [Wójcik’s questions P4 and P5](https://link.springer.com/article/10.1007/s00233-024-10482-2). The proof determines what the agent framework counts, how it detects omissions and when it can stop.
 
-[Lean 4 proofs](https://github.com/Ox24/witness-census/tree/v1.0.0/lean/Census) · [Run the experiments](https://github.com/Ox24/witness-census/blob/v1.0.0/research/REPRODUCE.md) · [Download the interactive example](https://github.com/Ox24/witness-census/releases/download/v1.0.0/explorer.html)
+[Lean 4 proofs](https://github.com/Ox24/witness-census/tree/v1.0.0/lean/Census) · [Run the experiments](https://github.com/Ox24/witness-census/blob/v1.0.0/research/REPRODUCE.md) · [Open the interactive example](https://ox24.github.io/witness-census/explorer.html) · [Offline copy](https://github.com/Ox24/witness-census/releases/download/v1.0.0/explorer.html)
 
 ### [Quantifier-Scoped Neural Agents for P versus NP](https://github.com/Ox24/quantifier-scoped-agents) &nbsp; · &nbsp; 2026
 
