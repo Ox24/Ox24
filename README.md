@@ -8,11 +8,28 @@
 
 **Bosch Corporate Research · Independent researcher**
 
-At Bosch Corporate Research, I work on software architecture, AI in production and real-time systems. My independent research asks how AI agents can help discover mathematical results and how Lean can check them.
+At Bosch Corporate Research, I work on software architecture, AI in production and real-time systems. In my independent research I study how AI agents choose tools, how they discover mathematical results and how Lean can check those results.
 
 [Website](https://ox24.github.io/) &nbsp; · &nbsp; [Google Scholar](https://scholar.google.com/citations?user=vGpBxbYAAAAJ&hl=en) &nbsp; · &nbsp; [0x24df@gmail.com](mailto:0x24df@gmail.com)
 
 ## Independent research
+
+### [EGRET](https://ox24.github.io/egret/) &nbsp; · &nbsp; 2026
+
+<a href="https://ox24.github.io/egret/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ox24.github.io/egret/banner-dark.svg">
+    <img src="https://ox24.github.io/egret/banner.svg" width="100%" alt="EGRET — Evidence-Guided Routing and Execution of Tools">
+  </picture>
+</a>
+
+**Yesterday “temperature” meant the bearing. Why did the same request read the room today?** EGRET is my agent harness for coding and data analysis. It checks which readings fit a question, asks when several match and records what ran. The same workspace works in a terminal, a local browser or your own application.
+
+[Try 300 readings](https://ox24.github.io/egret/explorer.html#catalog) · [Check an update order](https://ox24.github.io/egret/explorer.html#release) · [Download the starter kit](https://ox24.github.io/egret/egret-0.3.0.zip) · [Connect tools](https://ox24.github.io/egret/contracts.html) · [Embed the agent](https://ox24.github.io/egret/interfaces.html)
+
+**[The Tool That Was Right Yesterday](https://ox24.github.io/egret/#results)** · Preprint · [Read PDF](https://ox24.github.io/egret/egret.pdf)
+
+Two connector updates can hide a change in meaning. In an exhaustive three-provider experiment, checking only the final release missed **1,200 of 8,496** hazardous migrations. The [interactive comparison](https://ox24.github.io/egret/explorer.html#models) also shows how models handled new alternatives with native tools, shortlists and Freehand search.
 
 ### [QUAIL](https://github.com/Ox24/quail-lean) &nbsp; · &nbsp; 2026
 
