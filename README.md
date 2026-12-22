@@ -16,15 +16,17 @@ At Bosch Corporate Research, I work on software architecture, AI in production a
 
 ### [Witness Census](https://github.com/Ox24/witness-census) &nbsp; · &nbsp; 2026
 
-**[Certified Solution Counts for Agent Swarms and Sharp Word Lengths on a Directed Cycle](https://ox24.github.io/witness-census/)** · Preprint · [Read PDF](https://ox24.github.io/witness-census/paper.pdf)
+**[Sharp Word Lengths on Cycles and Tournaments with Certified Solution Counts for Agent Swarms](https://ox24.github.io/witness-census/)** · Preprint · [Read PDF](https://ox24.github.io/witness-census/paper.pdf)
 
-If three agents submit fifteen valid answers, how many different solutions have they found? In a 17-state experiment, fifteen words on a directed cycle produced eleven maps and just nine distinct sequences of fixed-point counts. A counting theorem shows that exactly fifteen sequences are possible. The framework constructed the six missing examples, and Lean verified that the catalogue was complete.
+Put one token at each corner of a pentagon. A move sends every token at one corner one or two steps clockwise. Can you reach the target `[4, 1, 1, 4, 4]` in five moves? [Try it in the browser](https://ox24.github.io/witness-census/explorer.html#routes). Six moves are necessary, and Lean checks that exactly **23** shortest solutions exist.
 
-[<img src="https://raw.githubusercontent.com/Ox24/witness-census/v1.0.0/paper/figures/swarm.png" alt="The agents found all four profiles in the seven-state trial. They found nine of fifteen in the seventeen-state trial, and the constructor supplied the other six." width="800">](https://github.com/Ox24/witness-census/tree/v1.0.0#the-mathematics)
+[<img src="https://raw.githubusercontent.com/Ox24/witness-census/v1.1.0/paper/figures/tournament.png" alt="One six-move route on five sites. Of the 300 targets with two destinations, 50 require six moves." width="800">](https://ox24.github.io/witness-census/explorer.html#routes)
 
-The paper gives the exact minimum word length for each attainable profile and answers [Wójcik’s questions P4 and P5](https://link.springer.com/article/10.1007/s00233-024-10482-2). The proof determines what the agent framework counts, how it detects omissions and when it can stop.
+For every odd $n\ge 5$, consider all strongly connected tournaments on $n$ sites. Which one minimizes the worst-case number of moves for targets with two destinations? The circulant tournament attains the minimum of **$n+1$**. This proves the rank-two case of [Conjecture 4.2 of Cameron and coauthors](https://link.springer.com/article/10.1007/s10801-016-0703-9#Sec4) in that range. The proof reduces the exceptional cases to three small routing problems. Three agents supplied valid endings. An independent search found another set. [Lean checks both](https://github.com/Ox24/witness-census/blob/v1.1.0/lean/Census/RankTwo.lean).
 
-[Lean 4 proofs](https://github.com/Ox24/witness-census/tree/v1.0.0/lean/Census) · [Run the experiments](https://github.com/Ox24/witness-census/blob/v1.0.0/research/REPRODUCE.md) · [Open the interactive example](https://ox24.github.io/witness-census/explorer.html) · [Offline copy](https://github.com/Ox24/witness-census/releases/download/v1.0.0/explorer.html)
+On directed cycles the paper answers [Wójcik’s questions P2, P4 and P5](https://link.springer.com/article/10.1007/s00233-024-10482-2). You can [change a target map](https://ox24.github.io/witness-census/explorer.html#maps) or [replay the 17-site trial](https://ox24.github.io/witness-census/explorer.html#profiles) to see why fifteen valid submissions covered only nine of the fifteen possible fixed-point profiles.
+
+[Download the CLI](https://github.com/Ox24/witness-census/releases/download/v1.1.0/witness-census.pyz) · [Give it a Lean goal](https://github.com/Ox24/witness-census/blob/v1.1.0/research/GOALS.md) · [Reproduce the results](https://github.com/Ox24/witness-census/blob/v1.1.0/research/REPRODUCE.md) · [Release 1.1.0](https://github.com/Ox24/witness-census/releases/tag/v1.1.0)
 
 ### [Quantifier-Scoped Neural Agents for P versus NP](https://github.com/Ox24/quantifier-scoped-agents) &nbsp; · &nbsp; 2026
 
