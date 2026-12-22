@@ -23,13 +23,13 @@ At Bosch Corporate Research, I work on software architecture, AI in production a
   </picture>
 </a>
 
-**Yesterday “temperature” meant the bearing. Why did the same request read the room today?** EGRET is my agent harness for coding and data analysis. It checks which readings fit a question, asks when several match and records what ran. The same workspace works in a terminal, a local browser or your own application.
+**Which tools finish the job?** Give an agent 100 tools and ask what happened to a machine in the last seven days. Finding the analyzer is only part of the job. Which database table, dates and stop records should it use? In the walkthrough, five calls answer the question. A live comparison and a chart take three more.
 
-[Try 300 readings](https://ox24.github.io/egret/explorer.html#catalog) · [Check an update order](https://ox24.github.io/egret/explorer.html#release) · [Download EGRET with the launcher](https://ox24.github.io/egret/egret-launcher-0.3.0.zip) · [Connect tools](https://ox24.github.io/egret/contracts.html) · [Embed the agent](https://ox24.github.io/egret/interfaces.html)
+I built EGRET so you can see why the agent chose each call. It checks where each argument came from, validates the replies and can switch to another approved source. Run it in a terminal, a local browser or your own application. The same harness supports coding tasks, Codex through ChatGPT sign-in and OpenRouter.
 
-**[The Tool That Was Right Yesterday](https://ox24.github.io/egret/#results)** · Preprint · [Read PDF](https://ox24.github.io/egret/egret.pdf)
+[Walk through eight calls](https://ox24.github.io/egret/explorer.html) · [Download the launcher](https://ox24.github.io/egret/egret-launcher-0.4.0.zip) · [Connect your tools](https://ox24.github.io/egret/tasks.html) · [Integrate EGRET](https://ox24.github.io/egret/interfaces.html)
 
-Two connector updates can hide a change in meaning. In an exhaustive three-provider experiment, checking only the final release missed **1,200 of 8,496** hazardous migrations. The [interactive comparison](https://ox24.github.io/egret/explorer.html#models) also shows how models handled new alternatives with native tools, shortlists and Freehand search.
+**[Which Tools Finish the Job?](https://ox24.github.io/egret/#results)** · Executing Multi-Step Requests Across Large Agent Tool Catalogs · [Paper](https://ox24.github.io/egret/egret.pdf) · [Evidence and offline checks](https://ox24.github.io/egret/egret-evidence-0.4.0.zip)
 
 ### [QUAIL](https://github.com/Ox24/quail-lean) &nbsp; · &nbsp; 2026
 
