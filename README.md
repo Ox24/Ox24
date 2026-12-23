@@ -23,13 +23,13 @@ At Bosch Corporate Research, I work on software architecture, AI in production a
   </picture>
 </a>
 
-**Which tool should an agent call next?** A catalog may have hundreds of functions and room to describe only a few. The highest-ranked call can still use the wrong record or leave too few calls to finish. I built EGRET to check which sequences still fit and where each argument comes from.
+**Which tool, which arguments?** I built EGRET for agents that work across hundreds of read operations. Connect a service once. The agent can look for a missing input, combine earlier results and choose between complete calls when more than one assignment fits.
 
-In six runs across 100- and 300-tool catalogs, Freehand and EGRET both returned the requested report and chart every time. Five Freehand runs and all six EGRET runs also recorded every required step. EGRET had extra field mappings. In a follow-up with shared mappings and a known site, every run passed and Freehand needed fewer replies by batching calls.
+I added that option to Microsoft Freehand and compared five interfaces. On twelve requests with 300 operations each, the direct shell, the shell with EGRET and a searchable native menu all obtained and cited both required results. Optional help took 71 replies against 82 for the direct shell. Requiring checked arguments left two requests unfinished.
 
-[Compare the decisions](https://ox24.github.io/egret/explorer.html) · [See the architecture](https://ox24.github.io/egret/#architecture) · [Download the launcher](https://ox24.github.io/egret/egret-launcher-0.5.0.zip) · [Connect your tools](https://ox24.github.io/egret/tasks.html) · [Integrate EGRET](https://ox24.github.io/egret/interfaces.html)
+[Compare the runs](https://ox24.github.io/egret/explorer.html) · [Catalog tests](https://ox24.github.io/egret/#search) · [Choose the inputs](https://ox24.github.io/egret/explorer.html#choices) · [Architecture](https://ox24.github.io/egret/#architecture) · [Get the launcher](https://ox24.github.io/egret/egret-launcher-0.6.0.zip) · [Connect a catalog](https://ox24.github.io/egret/readers.html) · [Integrate EGRET](https://ox24.github.io/egret/interfaces.html)
 
-**[Beyond the Shortlist](https://ox24.github.io/egret/#results)** · Choosing Tool Calls When the Catalog Does Not Fit · [Paper](https://ox24.github.io/egret/egret.pdf) · [Evidence and offline checks](https://ox24.github.io/egret/egret-evidence-0.5.0.zip)
+**[Which Tool, Which Arguments?](https://ox24.github.io/egret/#paper)** · EGRET and the Cost of Choice in Programmable Agent Harnesses · [Paper](https://ox24.github.io/egret/egret.pdf) · [Source and offline checks](https://ox24.github.io/egret/egret-evidence-0.6.0.zip)
 
 ### [QUAIL](https://github.com/Ox24/quail-lean) &nbsp; · &nbsp; 2026
 
