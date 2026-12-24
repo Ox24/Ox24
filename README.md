@@ -39,7 +39,9 @@ ensures temp < 65 || result(fan)
 
 The fan must be on at 65 or above. The finite checker covers all 332 reachable transitions. A separate timing argument bounds the response of **every release** under the specified host assumptions. Establishing those worst-case bounds on the target is essential for hard real-time use.
 
-[Learn the language](https://ox24.github.io/clockwing/) · [Run this example](https://ox24.github.io/clockwing/lab.html?task=thermal) · [Verify the program](https://ox24.github.io/clockwing/#proof) · [Source](https://github.com/Ox24/clockwing) · [Download](https://github.com/Ox24/clockwing/releases/latest) · [Research](https://ox24.github.io/clockwing/#paper)
+**Research preview.** Use simulated I/O only. [Code execution, warranty and liability](https://ox24.github.io/clockwing/#caution)
+
+[Learn the language](https://ox24.github.io/clockwing/) · [Run this example](https://ox24.github.io/clockwing/lab.html?task=thermal) · [Verify the program](https://ox24.github.io/clockwing/#proof) · [Source](https://github.com/Ox24/clockwing) · [Download](https://github.com/Ox24/clockwing/releases/latest) · [Read paper](https://ox24.github.io/clockwing/clockwing-language.pdf) · [Supporting studies](https://ox24.github.io/clockwing/#paper)
 
 ### [EGRET](https://ox24.github.io/egret/) &nbsp; · &nbsp; 2026
 
