@@ -52,17 +52,13 @@ The fan must be on at 65 or above. The finite checker covers all 332 reachable t
   </picture>
 </a>
 
-**Which tool, which arguments?** I built EGRET for agents that need several tools to answer one question. It reads service schemas, shows a compact directory in Microsoft Freehand and checks what crossed each service boundary. A result from one call can supply the next call’s inputs without a hand-written field map.
+**Two functions for hundreds of tools.** I built EGRET for questions that take several calls across different services. Its standalone agent, Focus, can search a catalog and read a result. The host checks each input against the service schema and records what came back. [Follow one request](https://ox24.github.io/egret/receipts.html#mixed/0009/freehand/focus) from a Git patch to a timetable and a time-zone conversion.
 
-On 396 paired requests across eight workloads, the index used **16.5% fewer model replies** and 17.5% fewer gross tokens. Freehand completed 239 requests and the index completed 249. Service calls went from 1,803 to 1,879. These are subscription usage counts. In 24 separate paid pairs, cost per completion rose 3.64%. With the index, Luna finished 18 more requests, Sol finished 7 fewer and Terra finished 1 fewer. With no rejected or unnecessary reads, completions went from 154 to 155.
+**67.9% lower inference cost per verified answer.** On the same 300 requests, hosted Freehand completed 156 and Focus completed 190. Keeping Freehand’s Bash loop and adding the Focus directory completed 176. The comparison includes failed attempts. It used five model routes and generated records. Mistral completed two fewer requests with Focus. One model produced no verified answers with any interface.
 
-For recurring work, two approved examples per series let EGRET fetch fresh records without another model request on 20 of 24 follow-ups.
+[Compare models and workloads](https://ox24.github.io/egret/#results) · [Run the offline example](https://ox24.github.io/egret/#start) · [Build on the code](https://ox24.github.io/egret/focus.html#build-on-the-code) · [Download EGRET](https://ox24.github.io/egret/#downloads)
 
-[Which service has the data?](https://ox24.github.io/egret/#owners) I moved two tables between services without changing the tool descriptions. Freehand cited both records on 16 of 24 requests. With the index and two automatic listings it did so on all 24. Service calls rose from 88 to 99. All eight additional pairs came from one model. [Inspect both placements](https://ox24.github.io/egret/#owner-runs).
-
-[Compare workloads and models](https://ox24.github.io/egret/#results) · [Inspect calls and inputs](https://ox24.github.io/egret/sequences.html) · [Architecture](https://ox24.github.io/egret/#architecture) · [Get the launcher](https://ox24.github.io/egret/egret-launcher-0.7.0.zip) · [Connect a catalog](https://ox24.github.io/egret/readers.html) · [Integrate EGRET](https://ox24.github.io/egret/interfaces.html)
-
-**[Which Tool, Which Arguments?](https://ox24.github.io/egret/#paper)** · EGRET and the Cost of Tool Use When Interfaces Change · [Paper](https://ox24.github.io/egret/egret.pdf) · [Source and offline checks](https://ox24.github.io/egret/egret-evidence-0.7.0.zip)
+**[Two Functions, Hundreds of Tools](https://ox24.github.io/egret/egret.pdf)** · EGRET and the Cost of Completing Agent Tasks · [Paper source, data and offline checks](https://ox24.github.io/egret/egret-cost-0.8.0.zip)
 
 ### [QUAIL](https://github.com/Ox24/quail-lean) &nbsp; · &nbsp; 2026
 
