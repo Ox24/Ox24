@@ -23,7 +23,7 @@ At Bosch Corporate Research, I work on software architecture, AI in production a
   </picture>
 </a>
 
-**Can a controller finish on time and still act on an old sample?** I built Clockwing to check the deadline and the age of the data together. Write a periodic task, declare its fallback outputs and try it against a trace. The compiler emits Rust, WebAssembly and proof obligations for Lean and Z3.
+**Can a controller finish on time and still act on an old sample?** I built Clockwing to check the deadline and the age of the data together. Write a periodic task, declare its fallback outputs and try it against a trace. The compiler emits Rust, WebAssembly and proof obligations for Lean and Z3. [Stop the sender](https://ox24.github.io/clockwing/#guard) to see how a separate clocked output guard handles a missing result.
 
 In the two-source example, the task has **106 µs of deadline slack**. Yet a sensor message can still be in flight if the scan starts at 100 µs, and at 300 µs a sample can already be too old. The model admits starts from **115 to 291 µs**. These bounds depend on the assumed host and network timing.
 
