@@ -8,7 +8,7 @@
 
 **Bosch Corporate Research · Independent researcher**
 
-At Bosch Corporate Research, I work on software architecture, AI in production and real-time systems. In my independent research I study how controllers meet timing contracts, how AI agents choose tools and how Lean can check mathematical discoveries.
+At Bosch Corporate Research, I work on software architecture, AI in production and real-time systems. In my independent research I study how to design and verify real-time programs, how AI agents choose tools and how Lean can check mathematical discoveries.
 
 [Website](https://ox24.github.io/) &nbsp; · &nbsp; [Google Scholar](https://scholar.google.com/citations?user=vGpBxbYAAAAJ&hl=en) &nbsp; · &nbsp; [0x24df@gmail.com](mailto:0x24df@gmail.com)
 
@@ -23,17 +23,23 @@ At Bosch Corporate Research, I work on software architecture, AI in production a
   </picture>
 </a>
 
-**Can a controller finish on time and still act on an old sample?** I built Clockwing to check the deadline and the age of the data together. Write a periodic task, declare its fallback outputs and try it against a trace. The compiler emits Rust, WebAssembly and proof obligations for Lean and Z3. [Stop the sender](https://ox24.github.io/clockwing/#guard) to see how a separate clocked output guard handles a missing result.
+**A programming language for real-time systems.** Clockwing brings deadlines, bounded arithmetic, persistent state and output contracts into the program. The compiler emits Rust and WebAssembly. Z3 searches for counterexamples and Lean checks proofs about the program and its timing assumptions.
 
-In the two-source example, the task has **106 µs of deadline slack**. Yet a sensor message can still be in flight if the scan starts at 100 µs, and at 300 µs a sample can already be too old. The model admits starts from **115 to 291 µs**. These bounds depend on the assumed host and network timing.
+```text
+task Thermal period 10000 deadline 200 fresh 220
+input temp : int[-40, 125] at 0
+state on : bool = false
+output fan : bool at 0 fallback true
 
-[Follow a temperature reading](https://ox24.github.io/clockwing/route.html) from a probe through a filter to a fan. The filter averages two readings. One can be **922 µs** old at handoff, the other **1,922 µs**. [Which Sample Reaches the Fan?](https://ox24.github.io/clockwing/clockwing-routes.pdf) explains the difference.
+let run = temp >= 65 || (on && temp > 55)
+next on = run
+write fan = run
+ensures temp < 65 || result(fan)
+```
 
-[Move the first reading by 1 µs](https://ox24.github.io/clockwing/timer.html) to make a 2 ms timer wait an extra cycle. [Has Enough Time Passed?](https://ox24.github.io/clockwing/clockwing-timer.pdf) derives the latest handoff and a schedule that reaches it.
+The fan must be on at 65 or above. The finite checker covers all 332 reachable transitions. A separate timing argument bounds the response of **every release** under the specified host assumptions. Establishing those worst-case bounds on the target is essential for hard real-time use.
 
-[Give a filter an older reading](https://ox24.github.io/clockwing/#wasm). One extra microsecond turns a result of **350** into **0** and costs an extra instruction. [Which Scan Costs More?](https://ox24.github.io/clockwing/clockwing-refinement.pdf) shows how Lean checks the WebAssembly file and counts the instructions on each path.
-
-[Change the phase](https://ox24.github.io/clockwing/#timing) · [Run a program](https://ox24.github.io/clockwing/lab.html) · [How Much Code Still Fits?](https://ox24.github.io/clockwing/clockwing.pdf) · [Inspect the proofs](https://github.com/Ox24/clockwing/tree/main/proofs) · [Source](https://github.com/Ox24/clockwing) · [Get the offline kit](https://github.com/Ox24/clockwing/releases/latest)
+[Learn the language](https://ox24.github.io/clockwing/) · [Run this example](https://ox24.github.io/clockwing/lab.html?task=thermal) · [Verify the program](https://ox24.github.io/clockwing/#proof) · [Source](https://github.com/Ox24/clockwing) · [Download](https://github.com/Ox24/clockwing/releases/latest) · [Research](https://ox24.github.io/clockwing/#paper)
 
 ### [EGRET](https://ox24.github.io/egret/) &nbsp; · &nbsp; 2026
 
