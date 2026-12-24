@@ -31,6 +31,8 @@ In the two-source example, the task has **106 µs of deadline slack**. Yet a sen
 
 [Move the first reading by 1 µs](https://ox24.github.io/clockwing/timer.html) to make a 2 ms timer wait an extra cycle. [Has Enough Time Passed?](https://ox24.github.io/clockwing/clockwing-timer.pdf) derives the latest handoff and a schedule that reaches it.
 
+[Give a filter an older reading](https://ox24.github.io/clockwing/#wasm). One extra microsecond turns a result of **350** into **0** and costs an extra instruction. [Which Scan Costs More?](https://ox24.github.io/clockwing/clockwing-refinement.pdf) shows how Lean checks the WebAssembly file and counts the instructions on each path.
+
 [Change the phase](https://ox24.github.io/clockwing/#timing) · [Run a program](https://ox24.github.io/clockwing/lab.html) · [How Much Code Still Fits?](https://ox24.github.io/clockwing/clockwing.pdf) · [Inspect the proofs](https://github.com/Ox24/clockwing/tree/main/proofs) · [Source](https://github.com/Ox24/clockwing) · [Get the offline kit](https://github.com/Ox24/clockwing/releases/latest)
 
 ### [EGRET](https://ox24.github.io/egret/) &nbsp; · &nbsp; 2026
