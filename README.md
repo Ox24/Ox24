@@ -44,13 +44,17 @@ In the two-source example, the task has **106 µs of deadline slack**. Yet a sen
   </picture>
 </a>
 
-**Which tool, which arguments?** I built EGRET for agents that work across hundreds of read operations. Connect a service once. The agent can look for a missing input, combine earlier results and choose between complete calls when more than one assignment fits.
+**Which tool, which arguments?** I built EGRET for agents that need several tools to answer one question. It reads service schemas, shows a compact directory in Microsoft Freehand and checks what crossed each service boundary. A result from one call can supply the next call’s inputs without a hand-written field map.
 
-I added that option to Microsoft Freehand and compared five interfaces. On twelve requests with 300 operations each, the direct shell, the shell with EGRET and a searchable native menu all obtained and cited both required results. Optional help took 71 replies against 82 for the direct shell. Requiring checked arguments left two requests unfinished.
+On 396 paired requests across eight workloads, the index used **16.5% fewer model replies** and 17.5% fewer gross tokens. Freehand completed 239 requests and the index completed 249. Service calls went from 1,803 to 1,879. These are subscription usage counts. In 24 separate paid pairs, cost per completion rose 3.64%. With the index, Luna finished 18 more requests, Sol finished 7 fewer and Terra finished 1 fewer. With no rejected or unnecessary reads, completions went from 154 to 155.
 
-[Compare the runs](https://ox24.github.io/egret/explorer.html) · [Catalog tests](https://ox24.github.io/egret/#search) · [Choose the inputs](https://ox24.github.io/egret/explorer.html#choices) · [Architecture](https://ox24.github.io/egret/#architecture) · [Get the launcher](https://ox24.github.io/egret/egret-launcher-0.6.0.zip) · [Connect a catalog](https://ox24.github.io/egret/readers.html) · [Integrate EGRET](https://ox24.github.io/egret/interfaces.html)
+For recurring work, two approved examples per series let EGRET fetch fresh records without another model request on 20 of 24 follow-ups.
 
-**[Which Tool, Which Arguments?](https://ox24.github.io/egret/#paper)** · EGRET and the Cost of Choice in Programmable Agent Harnesses · [Paper](https://ox24.github.io/egret/egret.pdf) · [Source and offline checks](https://ox24.github.io/egret/egret-evidence-0.6.0.zip)
+[Which service has the data?](https://ox24.github.io/egret/#owners) I moved two tables between services without changing the tool descriptions. Freehand cited both records on 16 of 24 requests. With the index and two automatic listings it did so on all 24. Service calls rose from 88 to 99. All eight additional pairs came from one model. [Inspect both placements](https://ox24.github.io/egret/#owner-runs).
+
+[Compare workloads and models](https://ox24.github.io/egret/#results) · [Inspect calls and inputs](https://ox24.github.io/egret/sequences.html) · [Architecture](https://ox24.github.io/egret/#architecture) · [Get the launcher](https://ox24.github.io/egret/egret-launcher-0.7.0.zip) · [Connect a catalog](https://ox24.github.io/egret/readers.html) · [Integrate EGRET](https://ox24.github.io/egret/interfaces.html)
+
+**[Which Tool, Which Arguments?](https://ox24.github.io/egret/#paper)** · EGRET and the Cost of Tool Use When Interfaces Change · [Paper](https://ox24.github.io/egret/egret.pdf) · [Source and offline checks](https://ox24.github.io/egret/egret-evidence-0.7.0.zip)
 
 ### [QUAIL](https://github.com/Ox24/quail-lean) &nbsp; · &nbsp; 2026
 
