@@ -27,7 +27,9 @@ At Bosch Corporate Research, I work on software architecture, AI in production a
 
 In the two-source example, the task has **106 µs of deadline slack**. Yet a sensor message can still be in flight if the scan starts at 100 µs, and at 300 µs a sample can already be too old. The model admits starts from **115 to 291 µs**. These bounds depend on the assumed host and network timing.
 
-[Follow a temperature reading](https://ox24.github.io/clockwing/route.html) from a probe through a filter to a fan. The filter averages two readings. One can be **922 µs** old at handoff, the other **1,922 µs**. [Which Sample Reaches the Fan?](https://ox24.github.io/clockwing/clockwing-routes.pdf) derives the exact number of start-time pairs that meet both limits.
+[Follow a temperature reading](https://ox24.github.io/clockwing/route.html) from a probe through a filter to a fan. The filter averages two readings. One can be **922 µs** old at handoff, the other **1,922 µs**. [Which Sample Reaches the Fan?](https://ox24.github.io/clockwing/clockwing-routes.pdf) explains the difference.
+
+[Move the first reading by 1 µs](https://ox24.github.io/clockwing/timer.html) to make a 2 ms timer wait an extra cycle. [Has Enough Time Passed?](https://ox24.github.io/clockwing/clockwing-timer.pdf) derives the latest handoff and a schedule that reaches it.
 
 [Change the phase](https://ox24.github.io/clockwing/#timing) · [Run a program](https://ox24.github.io/clockwing/lab.html) · [How Much Code Still Fits?](https://ox24.github.io/clockwing/clockwing.pdf) · [Inspect the proofs](https://github.com/Ox24/clockwing/tree/main/proofs) · [Source](https://github.com/Ox24/clockwing) · [Get the offline kit](https://github.com/Ox24/clockwing/releases/latest)
 
