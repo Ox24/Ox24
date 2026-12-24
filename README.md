@@ -56,9 +56,11 @@ The fan must be on at 65 or above. The finite checker covers all 332 reachable t
 
 **67.9% lower inference cost per verified answer.** On the same 300 requests, hosted Freehand completed 156 and Focus completed 190. Keeping Freehand’s Bash loop and adding the Focus directory completed 176. The comparison includes failed attempts. It used five model routes and generated records. Mistral completed two fewer requests with Focus. One model produced no verified answers with any interface.
 
+In a separate [test of long results](https://ox24.github.io/egret/#long-results), Focus with result search and Freehand each found all 18 references. Search cost 71.8% less. When the task required comparing all 64 records, search solved four of nine requests. Freehand with the directory solved all nine.
+
 [Compare models and workloads](https://ox24.github.io/egret/#results) · [Run the offline example](https://ox24.github.io/egret/#start) · [Build on the code](https://ox24.github.io/egret/focus.html#build-on-the-code) · [Download EGRET](https://ox24.github.io/egret/#downloads)
 
-**[Two Functions, Hundreds of Tools](https://ox24.github.io/egret/egret.pdf)** · EGRET and the Cost of Completing Agent Tasks · [Paper source, data and offline checks](https://ox24.github.io/egret/egret-cost-0.8.0.zip)
+**[Two Functions, Hundreds of Tools](https://ox24.github.io/egret/egret.pdf)** · EGRET and the Cost of Completing Agent Tasks · [Paper source, data and offline checks](https://ox24.github.io/egret/egret-cost-0.8.1.zip)
 
 ### [QUAIL](https://github.com/Ox24/quail-lean) &nbsp; · &nbsp; 2026
 
