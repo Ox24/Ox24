@@ -8,11 +8,26 @@
 
 **Bosch Corporate Research · Independent researcher**
 
-At Bosch Corporate Research, I work on software architecture, AI in production and real-time systems. In my independent research I study how AI agents choose tools, how they discover mathematical results and how Lean can check those results.
+At Bosch Corporate Research, I work on software architecture, AI in production and real-time systems. In my independent research I study how controllers meet timing contracts, how AI agents choose tools and how Lean can check mathematical discoveries.
 
 [Website](https://ox24.github.io/) &nbsp; · &nbsp; [Google Scholar](https://scholar.google.com/citations?user=vGpBxbYAAAAJ&hl=en) &nbsp; · &nbsp; [0x24df@gmail.com](mailto:0x24df@gmail.com)
 
 ## Independent research
+
+### [Clockwing](https://ox24.github.io/clockwing/) &nbsp; · &nbsp; 2026
+
+<a href="https://ox24.github.io/clockwing/">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://ox24.github.io/clockwing/brand/banner-dark.svg">
+    <img src="https://ox24.github.io/clockwing/brand/banner.svg" width="100%" alt="Clockwing — A language for real-time tasks">
+  </picture>
+</a>
+
+**Can a controller finish on time and still act on an old sample?** I built Clockwing to check the deadline and the age of the data together. Write a periodic task, declare its fallback outputs and try it against a trace. The compiler emits Rust, WebAssembly and proof obligations for Lean and Z3.
+
+In the two-source example, the task has **106 µs of deadline slack**. Yet a sensor message can still be in flight if the scan starts at 100 µs, and at 300 µs a sample can already be too old. The model admits starts from **115 to 291 µs**. These bounds depend on the assumed host and network timing.
+
+[Change the phase](https://ox24.github.io/clockwing/#timing) · [Run a program](https://ox24.github.io/clockwing/lab.html) · [How Much Code Still Fits?](https://ox24.github.io/clockwing/clockwing.pdf) · [Inspect the proofs](https://github.com/Ox24/clockwing/tree/main/proofs) · [Source](https://github.com/Ox24/clockwing) · [Get the offline kit](https://github.com/Ox24/clockwing/releases/latest)
 
 ### [EGRET](https://ox24.github.io/egret/) &nbsp; · &nbsp; 2026
 
