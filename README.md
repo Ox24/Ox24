@@ -19,29 +19,34 @@ At Bosch Corporate Research, I work on software architecture, AI in production a
 <a href="https://ox24.github.io/clockwing/">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://ox24.github.io/clockwing/brand/banner-dark.svg">
-    <img src="https://ox24.github.io/clockwing/brand/banner.svg" width="100%" alt="Clockwing — A language for real-time tasks">
+    <img src="https://ox24.github.io/clockwing/brand/banner.svg" width="100%" alt="Clockwing — A programming language for hard real-time systems">
   </picture>
 </a>
 
-**A programming language for real-time systems.** Clockwing brings deadlines, bounded arithmetic, persistent state and output contracts into the program. The compiler emits Rust and WebAssembly. Z3 searches for counterexamples and Lean checks proofs about the program and its timing assumptions.
+**A programming language for hard real-time systems.** Clockwing has typed functions, records, arrays, bounded loops, optional results and persistent state. Add an entry point when you need a deadline for a call, periodic job or event handler.
 
 ```text
-task Thermal period 10000 deadline 200 fresh 220
-input temp : int[-40, 125] at 0
-state on : bool = false
-output fan : bool at 0 fallback true
+fn maximum(xs: [i16; 4]) -> i16
+    ensures { all x in xs { x <= result } }
+    ensures { any x in xs { x == result } }
+{
+    var best = xs[0];
+    for x in xs {
+        if x > best { best = x; }
+    }
+    return best;
+}
 
-let run = temp >= 65 || (on && temp > 55)
-next on = run
-write fan = run
-ensures temp < 65 || result(fan)
+entry maximum deadline 120us fallback 0;
 ```
 
-The fan must be on at 65 or above. The finite checker covers all 332 reachable transitions. A separate timing argument bounds the response of **every release** under the specified host assumptions. Establishing those worst-case bounds on the target is essential for hard real-time use.
+The first clause says the result bounds every element. The second requires it to occur in the array. Together they determine exactly one answer. Change the program or remove a clause in the [browser editor](https://ox24.github.io/clockwing/editor.html?example=maximum&panel=contract) to check the difference.
+
+The compiler emits WebAssembly directly. Lean checks the source, the delivered module and a proof that every response reaches the host by the deadline under explicit worst-case assumptions. The example uses hypothetical costs. A deployment needs independent timing evidence for the target.
 
 **Research preview.** Use simulated I/O only. [Code execution, warranty and liability](https://ox24.github.io/clockwing/#caution)
 
-[Learn the language](https://ox24.github.io/clockwing/) · [Run this example](https://ox24.github.io/clockwing/lab.html?task=thermal) · [Verify the program](https://ox24.github.io/clockwing/#proof) · [Source](https://github.com/Ox24/clockwing) · [Download](https://github.com/Ox24/clockwing/releases/latest) · [Read paper](https://ox24.github.io/clockwing/clockwing-language.pdf) · [Supporting studies](https://ox24.github.io/clockwing/#paper)
+[Learn the language](https://ox24.github.io/clockwing/) · [Run this example](https://ox24.github.io/clockwing/editor.html?example=maximum) · [Verify the program](https://ox24.github.io/clockwing/#proof) · [Roadmap](https://ox24.github.io/clockwing/roadmap.html) · [Source](https://github.com/Ox24/clockwing) · [Download](https://github.com/Ox24/clockwing/releases/latest) · [Read paper](https://ox24.github.io/clockwing/clockwing-language.pdf) · [Supporting studies](https://ox24.github.io/clockwing/#paper)
 
 ### [EGRET](https://ox24.github.io/egret/) &nbsp; · &nbsp; 2026
 
