@@ -44,7 +44,7 @@ The first clause says the result bounds every element. The second requires it to
 
 The compiler emits WebAssembly directly. Lean checks the source, the delivered module and a proof that every response reaches the host by the deadline under explicit worst-case assumptions. The example uses hypothetical costs. A deployment needs independent timing evidence for the target.
 
-In [0.8.1](https://github.com/Ox24/clockwing/releases/tag/v0.8.1), use `map` to build fixed-size arrays. [Trace a matrix transposition](https://ox24.github.io/clockwing/editor.html?example=transpose&panel=trace) or [check a minimum edit distance algorithm](https://ox24.github.io/clockwing/editor.html?example=edit&panel=tests).
+In [0.8.2](https://github.com/Ox24/clockwing/releases/tag/v0.8.2), save a failing sequence as a test and ask Lean to check the violation. [Replay the counterexample](https://ox24.github.io/clockwing/#counterexample) or [trace a matrix transposition](https://ox24.github.io/clockwing/editor.html?example=transpose&panel=trace).
 
 **Research preview.** Use simulated I/O only. [Code execution, warranty and liability](https://ox24.github.io/clockwing/#caution)
 
