@@ -59,15 +59,13 @@ In [0.8.6](https://github.com/Ox24/clockwing/releases/tag/v0.8.6), [prove state 
   </picture>
 </a>
 
-**Two functions for hundreds of tools.** I built EGRET for questions that take several calls across different services. Its standalone agent, Focus, can search a catalog and read a result. The host checks each input against the service schema and records what came back. [Follow one request](https://ox24.github.io/egret/receipts.html#mixed/0009/freehand/focus) from a Git patch to a timetable and a time-zone conversion.
+**When should an agent switch to code?** I built EGRET on Microsoft Freehand for questions that take several tool calls. It discovers service schemas, checks proposed inputs and can offer Python on a single result before the next read. It runs in a terminal, a local browser or an application.
 
-**67.9% lower inference cost per verified answer.** On the same 300 requests, hosted Freehand completed 156 and Focus completed 190. Keeping Freehand’s Bash loop and adding the Focus directory completed 176. The comparison includes failed attempts. It used five model routes and generated records. Mistral completed two fewer requests with Focus. One model produced no verified answers with any interface.
+**74.9% lower model cost per supported answer** in a [matched comparison](https://ox24.github.io/egret/#results) on three models. With 317 operations and generated records, EGRET Auto supported 158 of 180 requests. Freehand starting in Bash supported 116. The bill includes failures and one unresolved reservation, and excludes local compute. Inspect [a calculation that helped](https://ox24.github.io/egret/routes.html#switch/0018/freehand/auto) and [a request Freehand won](https://ox24.github.io/egret/routes.html#switch/0153/freehand/auto).
 
-In a separate [test of long results](https://ox24.github.io/egret/#long-results), Focus with result search and Freehand each found all 18 references. Search cost 71.8% less. When the task required comparing all 64 records, search solved four of nine requests. Freehand with the directory solved all nine.
+[Run the harness](https://ox24.github.io/egret/#start) · [Connect tools](https://ox24.github.io/egret/automatic.html) · [Embed EGRET](https://ox24.github.io/egret/interfaces.html) · [Downloads](https://ox24.github.io/egret/#downloads)
 
-[Compare models and workloads](https://ox24.github.io/egret/#results) · [Run the offline example](https://ox24.github.io/egret/#start) · [Build on the code](https://ox24.github.io/egret/focus.html#build-on-the-code) · [Download EGRET](https://ox24.github.io/egret/#downloads)
-
-**[Two Functions, Hundreds of Tools](https://ox24.github.io/egret/egret.pdf)** · EGRET and the Cost of Completing Agent Tasks · [Paper source, data and offline checks](https://ox24.github.io/egret/egret-cost-0.8.1.zip)
+**[When Should an Agent Switch to Code?](https://ox24.github.io/egret/egret.pdf)** · EGRET on Freehand for Large Tool Catalogs · [Source, data and offline checks](https://ox24.github.io/egret/egret-cost-0.9.0.zip)
 
 ### [QUAIL](https://github.com/Ox24/quail-lean) &nbsp; · &nbsp; 2026
 
