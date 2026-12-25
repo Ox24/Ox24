@@ -44,7 +44,7 @@ The first clause says the result bounds every element. The second requires it to
 
 The compiler emits WebAssembly directly. Lean checks the source, the delivered module and a proof that every response reaches the host by the deadline under explicit worst-case assumptions. The example uses hypothetical costs. A deployment needs independent timing evidence for the target.
 
-In [0.8.8](https://github.com/Ox24/clockwing/releases/tag/v0.8.8), [verify projects together](https://ox24.github.io/clockwing/proofs.html) and inspect which definitions can share a proof. [Edit a function](https://ox24.github.io/clockwing/editor.html?example=pixel), [prove a state invariant](https://ox24.github.io/clockwing/invariants.html) or [verify a deadline miss on a shared processor](https://ox24.github.io/clockwing/mixed.html?case=miss).
+In [0.8.9](https://github.com/Ox24/clockwing/releases/tag/v0.8.9), `restart if` starts one stateful call from its initial values. [Run a streaming decoder](https://ox24.github.io/clockwing/recovery.html), [check a proof across two programs](https://ox24.github.io/clockwing/proofs.html) or [verify a deadline miss on a shared processor](https://ox24.github.io/clockwing/mixed.html?case=miss).
 
 **Research preview.** Use simulated I/O only. [Code execution, warranty and liability](https://ox24.github.io/clockwing/#caution)
 
