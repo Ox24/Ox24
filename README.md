@@ -44,7 +44,7 @@ The first clause says the result bounds every element. The second requires it to
 
 The compiler emits WebAssembly directly. Lean checks the source, the delivered module and a proof that every response reaches the host by the deadline under explicit worst-case assumptions. The example uses hypothetical costs. A deployment needs independent timing evidence for the target.
 
-In [0.8.4](https://github.com/Ox24/clockwing/releases/tag/v0.8.4), check deadlines for [periodic jobs and event handlers on one processor](https://ox24.github.io/clockwing/mixed.html). [Verify a missed deadline](https://ox24.github.io/clockwing/mixed.html?case=miss) or [try two libraries in one program](https://ox24.github.io/clockwing/editor.html?example=features&panel=functions).
+In [0.8.5](https://github.com/Ox24/clockwing/releases/tag/v0.8.5), declare how many earlier calls can affect a return value. [Trace the data through two mailboxes](https://ox24.github.io/clockwing/history.html) or [verify a deadline miss on a shared processor](https://ox24.github.io/clockwing/mixed.html?case=miss).
 
 **Research preview.** Use simulated I/O only. [Code execution, warranty and liability](https://ox24.github.io/clockwing/#caution)
 
